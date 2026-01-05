@@ -1,0 +1,13 @@
+{
+  "name": "geochat-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "lucide-react": "^0.400.0"
+  },
+  "scripts": {
+    "start": "react-scripts start"
+  }
+}

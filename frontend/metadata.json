@@ -1,0 +1,7 @@
+{
+  "name": "GeoChat Pro",
+  "description": "A real-time, location-restricted chatroom application allowing users to connect with others within a specific radius. Features 2-hour messaging windows and precise geographic fencing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

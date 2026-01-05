@@ -1,0 +1,14 @@
+
+{
+  "name": "geochat-pro-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start:frontend": "npm start --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "dev": "npm run start:frontend"
+  }
+}
